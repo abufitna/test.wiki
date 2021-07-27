@@ -1,8 +1,8 @@
 do stuff
 
-'apk add --update nodejs npm'
+    apk add --update nodejs npm
 
 more stuff
 
-'npm install -g --unsafe-perm node-red'
+    npm install -g --unsafe-perm node-red
 
